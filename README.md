@@ -94,14 +94,14 @@
 
 ## 🌐 Featured Projects
 
-📌 **HodlEye Crypto Price Tracker**  
+📌 **Crypto Price Tracker**  
 > 🪙 Live price monitoring, unlimited alerts, portfolio tracking – an affordable alternative to TradingView.  
- [💻 GitHub](https://github.com/Gerald-Ha/HodlEye-Crypto-Price-Tracker)
+ [💻 GitHub](https://github.com/Gerald-Ha/Crypto-Price-Tracker)
 
 📌 **Crypto News & Economic Calendar Integration**  
 > Real-time news feed and economic calendar with Binance & OKX API support.
 
-📌 **HodlEye Notify Desktop App**  
+📌 **Notify Desktop App**  
 > .NET MAUI Windows app delivering instant notifications.
 
 ---
